@@ -1,0 +1,1 @@
+export { default } from "file:///C:/Users/ASUS/Desktop/Web/Vue_JS/app-store-02/node_modules/.pnpm/@nuxt+vite-builder@4.2.2_@t_c84d11cc491cbe4a65af572555899eb4/node_modules/@nuxt/vite-builder/dist/runtime/vite-node.mjs"
